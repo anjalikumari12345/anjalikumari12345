@@ -60,7 +60,7 @@ ${phrases.map((_, i) => `.r${i}{animation-delay:${i * 3}s}`).join("")}
   const statsSvg = stats.map(([n, t], i) => {
     const x = 60 + i * (statW + 16);
     return `<rect x="${x}" y="292" width="${statW}" height="76" rx="10" fill="${C.card}" stroke="${C.line}"/>
-<text class="serif" x="${x + 20}" y="328" font-size="27" fill="${C.ink}">${esc(n)}</text>
+<text x="${x + 20}" y="328" font-size="27" font-weight="700" fill="${C.ink}">${esc(n)}</text>
 <text class="mono" x="${x + 20}" y="352" font-size="13.5" fill="${C.muted}">${esc(t)}</text>`;
   }).join("\n");
   return svg(W, H, "Anjali Kumari, AI/ML Engineer. I build machine learning systems, and I write the tasks that break them. Open to AI/ML roles in Gurugram and can join immediately.", `
