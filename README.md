@@ -13,6 +13,8 @@ B.Tech in Computer Science, GD Goenka University (2026, CGPA 9.88). Based in Gur
 
 | Project | Live demo | What it does | Built with |
 |---|---|---|---|
+| [mini-agent-benchmark](https://github.com/anjalikumari12345/mini-agent-benchmark) | [Results](https://anjalikumari12345.github.io/mini-agent-benchmark/) | A benchmark for command-line AI agents: sandboxed tasks, weighted checks with cheat detectors, LLM-judged rubrics, and baseline agents that prove each score means something. | Python, Claude API, Docker |
+| [support-agent-eval](https://github.com/anjalikumari12345/support-agent-eval) | Run locally | A customer support agent with RAG, tool use and human handover, plus a 36-case evaluation of tool use, grounding, escalation and safety. | Python, Claude API, Streamlit |
 | [it-ticket-ai-service](https://github.com/anjalikumari12345/it-ticket-ai-service) | [Open](https://anjalikumari12345.github.io/it-ticket-ai-service/) | Classifies IT helpdesk tickets by category and priority, suggests fixes from similar past tickets, and flags low-confidence cases for human review. Served as a REST API. | Python, Scikit-learn, Flask |
 | [night-vision-motion-highlighter](https://github.com/anjalikumari12345/night-vision-motion-highlighter) | [Open](https://anjalikumari12345.github.io/night-vision-motion-highlighter/) | Detects and highlights moving objects in low-light video, with an ablation study and a comparison of six edge detectors. | Python, OpenCV, NumPy |
 | [isl-gesture-to-speech](https://github.com/anjalikumari12345/isl-gesture-to-speech) | [Open](https://anjalikumari12345.github.io/isl-gesture-to-speech/) | Converts Indian Sign Language hand gestures to text and speech in real time on a web dashboard. | Python, MediaPipe, Scikit-learn, Flask |
