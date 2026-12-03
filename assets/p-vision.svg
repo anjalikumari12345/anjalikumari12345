@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 336" width="600" height="336" role="img" aria-label="Night-Vision Motion Highlighter. Finds and outlines moving objects in dark, noisy video with CLAHE, frame subtraction, edges and morphology. 0.115 to 0.544: F1 against plain frame subtraction. 6 detectors: compared, with an ablation of every step. Built with Python, OpenCV, OpenCV.js.">
+<title>Night-Vision Motion Highlighter. Finds and outlines moving objects in dark, noisy video with CLAHE, frame subtraction, edges and morphology. 0.115 to 0.544: F1 against plain frame subtraction. 6 detectors: compared, with an ablation of every step. Built with Python, OpenCV, OpenCV.js.</title>
+<style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+.serif{font-family:Georgia,'Times New Roman',serif}
+.pulse{animation:pulse 2s ease-in-out infinite}@keyframes pulse{50%{opacity:.3}}.arrow{animation:nudge 1.6s ease-in-out infinite}@keyframes nudge{50%{transform:translateX(5px)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+
+<rect x=".5" y=".5" width="599" height="335" rx="14" fill="#171f2f" stroke="#2a3550"/>
+<rect x="28" y="0" width="64" height="4" fill="#f0a94a"/>
+<text class="mono" x="28" y="45" font-size="13.5" letter-spacing="1.5" fill="#f0a94a">COMPUTER VISION</text>
+<circle class="pulse" cx="520.4" cy="40" r="5" fill="#3ecf9a"/><text class="mono" x="572" y="45" text-anchor="end" font-size="13.5" fill="#3ecf9a">LIVE</text>
+<text x="28" y="86" font-size="27" font-weight="700" fill="#eef2fb">Night-Vision Motion Highlighter</text>
+<text x="28" y="118" font-size="17" fill="#b9c4d8">Finds and outlines moving objects in dark, noisy video</text>
+<text x="28" y="142" font-size="17" fill="#b9c4d8">with CLAHE, frame subtraction, edges and morphology.</text>
+<rect x="28" y="164" width="3" height="18" fill="#f0a94a"/><text x="41" y="178" font-size="15.5" fill="#8493ad"><tspan font-weight="700" fill="#eef2fb">0.115 to 0.544</tspan>  F1 against plain frame subtraction</text>
+<rect x="28" y="192" width="3" height="18" fill="#f0a94a"/><text x="41" y="206" font-size="15.5" fill="#8493ad"><tspan font-weight="700" fill="#eef2fb">6 detectors</tspan>  compared, with an ablation of every step</text>
+<rect x="28" y="248" width="70" height="27" rx="6" fill="#0e1420" stroke="#2a3550"/><text class="mono" x="39" y="266" font-size="13" fill="#b9c4d8">Python</text><rect x="106" y="248" width="70" height="27" rx="6" fill="#0e1420" stroke="#2a3550"/><text class="mono" x="117" y="266" font-size="13" fill="#b9c4d8">OpenCV</text><rect x="184" y="248" width="94" height="27" rx="6" fill="#0e1420" stroke="#2a3550"/><text class="mono" x="195" y="266" font-size="13" fill="#b9c4d8">OpenCV.js</text>
+<rect x="28" y="290" width="544" height="1" fill="#2a3550"/>
+<text class="mono" x="554" y="318" text-anchor="end" font-size="14.5" fill="#f0a94a">Open live demo</text>
+<text class="mono arrow" x="560" y="318" font-size="15" fill="#f0a94a">→</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 298 46" width="298" height="46" role="img" aria-label="Open interactive portfolio">
+<title>Open interactive portfolio</title>
+<style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+.serif{font-family:Georgia,'Times New Roman',serif}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="297" height="45" rx="9" fill="#ff7a68" stroke="#ff7a68"/>
+<text class="mono" x="149" y="29" text-anchor="middle" font-size="15" font-weight="700" fill="#14171c">Open interactive portfolio</text>
+</svg>

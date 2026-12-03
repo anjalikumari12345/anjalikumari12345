@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 336" width="600" height="336" role="img" aria-label="Support Agent with Evaluation. A support agent with retrieval, tools and human handover, and a test set that measures whether it does them correctly. 36 cases: in 7 categories, graded on 6 kinds of check. Access control: enforced in the tool, not in the prompt. Built with Python, Claude API, RAG (BM25), Streamlit.">
+<title>Support Agent with Evaluation. A support agent with retrieval, tools and human handover, and a test set that measures whether it does them correctly. 36 cases: in 7 categories, graded on 6 kinds of check. Access control: enforced in the tool, not in the prompt. Built with Python, Claude API, RAG (BM25), Streamlit.</title>
+<style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+.serif{font-family:Georgia,'Times New Roman',serif}
+.pulse{animation:pulse 2s ease-in-out infinite}@keyframes pulse{50%{opacity:.3}}.arrow{animation:nudge 1.6s ease-in-out infinite}@keyframes nudge{50%{transform:translateX(5px)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+
+<rect x=".5" y=".5" width="599" height="335" rx="14" fill="#171f2f" stroke="#2a3550"/>
+<rect x="28" y="0" width="64" height="4" fill="#b197fc"/>
+<text class="mono" x="28" y="45" font-size="13.5" letter-spacing="1.5" fill="#b197fc">AGENTIC AI</text>
+
+<text x="28" y="86" font-size="27" font-weight="700" fill="#eef2fb">Support Agent with Evaluation</text>
+<text x="28" y="118" font-size="17" fill="#b9c4d8">A support agent with retrieval, tools and human</text>
+<text x="28" y="142" font-size="17" fill="#b9c4d8">handover, and a test set that measures whether it does</text>
+<text x="28" y="166" font-size="17" fill="#b9c4d8">them correctly.</text>
+<rect x="28" y="188" width="3" height="18" fill="#b197fc"/><text x="41" y="202" font-size="15.5" fill="#8493ad"><tspan font-weight="700" fill="#eef2fb">36 cases</tspan>  in 7 categories, graded on 6 kinds of check</text>
+<rect x="28" y="216" width="3" height="18" fill="#b197fc"/><text x="41" y="230" font-size="15.5" fill="#8493ad"><tspan font-weight="700" fill="#eef2fb">Access control</tspan>  enforced in the tool, not in the prompt</text>
+<rect x="28" y="248" width="70" height="27" rx="6" fill="#0e1420" stroke="#2a3550"/><text class="mono" x="39" y="266" font-size="13" fill="#b9c4d8">Python</text><rect x="106" y="248" width="102" height="27" rx="6" fill="#0e1420" stroke="#2a3550"/><text class="mono" x="117" y="266" font-size="13" fill="#b9c4d8">Claude API</text><rect x="216" y="248" width="102" height="27" rx="6" fill="#0e1420" stroke="#2a3550"/><text class="mono" x="227" y="266" font-size="13" fill="#b9c4d8">RAG (BM25)</text><rect x="326" y="248" width="94" height="27" rx="6" fill="#0e1420" stroke="#2a3550"/><text class="mono" x="337" y="266" font-size="13" fill="#b9c4d8">Streamlit</text>
+<rect x="28" y="290" width="544" height="1" fill="#2a3550"/>
+<text class="mono" x="554" y="318" text-anchor="end" font-size="14.5" fill="#b197fc">View code</text>
+<text class="mono arrow" x="560" y="318" font-size="15" fill="#b197fc">→</text>
+</svg>

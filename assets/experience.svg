@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 462" width="1200" height="462" role="img" aria-label="Experience: Post-LLM Intern at Ethara.AI, Feb 2026 to Nov 2026. Led task design for a terminal-based benchmark for AI agents. Wrote grading rubrics, evaluated and compared LLM responses, and reported where frontier models fail in reasoning, instruction-following and truthfulness. Research Intern at GD Goenka University, Jul 2025 to Dec 2025. Researched AI and large language models, analysed transformer-based architectures, and co-designed AI workflows with a four-member research team. Software Intern (R&amp;D) at SciCept Advanced Technologies, May 2025 to Jul 2025. Built a night-vision motion-highlighting algorithm in Python and OpenCV: CLAHE, frame subtraction, edge detection and morphology, tuned on wildlife, human-activity and static-background video.">
+<title>Experience: Post-LLM Intern at Ethara.AI, Feb 2026 to Nov 2026. Led task design for a terminal-based benchmark for AI agents. Wrote grading rubrics, evaluated and compared LLM responses, and reported where frontier models fail in reasoning, instruction-following and truthfulness. Research Intern at GD Goenka University, Jul 2025 to Dec 2025. Researched AI and large language models, analysed transformer-based architectures, and co-designed AI workflows with a four-member research team. Software Intern (R&amp;D) at SciCept Advanced Technologies, May 2025 to Jul 2025. Built a night-vision motion-highlighting algorithm in Python and OpenCV: CLAHE, frame subtraction, edge detection and morphology, tuned on wildlife, human-activity and static-background video.</title>
+<style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+.serif{font-family:Georgia,'Times New Roman',serif}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="1199" height="461" rx="16" fill="#171f2f" stroke="#2a3550"/><circle cx="74" cy="52" r="6" fill="#ff7a68"/>
+<rect x="73" y="62" width="2" height="131" fill="#2a3550"/>
+<text x="104" y="59" font-size="22" font-weight="700" fill="#eef2fb">Post-LLM Intern<tspan font-weight="400" fill="#8493ad">   Ethara.AI</tspan></text>
+<text class="mono" x="1140" y="59" text-anchor="end" font-size="15" fill="#8493ad">Feb 2026 to Nov 2026</text>
+<text x="104" y="93" font-size="17.5" fill="#b9c4d8">Led task design for a terminal-based benchmark for AI agents. Wrote grading rubrics,</text>
+<text x="104" y="118" font-size="17.5" fill="#b9c4d8">evaluated and compared LLM responses, and reported where frontier models fail in reasoning,</text>
+<text x="104" y="143" font-size="17.5" fill="#b9c4d8">instruction-following and truthfulness.</text><circle cx="74" cy="199" r="6" fill="#2a3550"/>
+<rect x="73" y="209" width="2" height="106" fill="#2a3550"/>
+<text x="104" y="206" font-size="22" font-weight="700" fill="#eef2fb">Research Intern<tspan font-weight="400" fill="#8493ad">   GD Goenka University</tspan></text>
+<text class="mono" x="1140" y="206" text-anchor="end" font-size="15" fill="#8493ad">Jul 2025 to Dec 2025</text>
+<text x="104" y="240" font-size="17.5" fill="#b9c4d8">Researched AI and large language models, analysed transformer-based architectures, and</text>
+<text x="104" y="265" font-size="17.5" fill="#b9c4d8">co-designed AI workflows with a four-member research team.</text><circle cx="74" cy="321" r="6" fill="#2a3550"/>
+
+<text x="104" y="328" font-size="22" font-weight="700" fill="#eef2fb">Software Intern (R&amp;D)<tspan font-weight="400" fill="#8493ad">   SciCept Advanced Technologies</tspan></text>
+<text class="mono" x="1140" y="328" text-anchor="end" font-size="15" fill="#8493ad">May 2025 to Jul 2025</text>
+<text x="104" y="362" font-size="17.5" fill="#b9c4d8">Built a night-vision motion-highlighting algorithm in Python and OpenCV: CLAHE, frame</text>
+<text x="104" y="387" font-size="17.5" fill="#b9c4d8">subtraction, edge detection and morphology, tuned on wildlife, human-activity and</text>
+<text x="104" y="412" font-size="17.5" fill="#b9c4d8">static-background video.</text>
+</svg>

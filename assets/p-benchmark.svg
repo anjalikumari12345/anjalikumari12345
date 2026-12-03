@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 336" width="600" height="336" role="img" aria-label="Mini Agent Benchmark. A benchmark for command-line AI agents. Every task ships with baseline agents that prove its score means something. 100 / 0 / 0: reference, do-nothing and cheating agents. 15.3 to 0: a cheating agent's score once cheat detectors are on. Built with Python, Claude API, Docker, Bash.">
+<title>Mini Agent Benchmark. A benchmark for command-line AI agents. Every task ships with baseline agents that prove its score means something. 100 / 0 / 0: reference, do-nothing and cheating agents. 15.3 to 0: a cheating agent's score once cheat detectors are on. Built with Python, Claude API, Docker, Bash.</title>
+<style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+.serif{font-family:Georgia,'Times New Roman',serif}
+.pulse{animation:pulse 2s ease-in-out infinite}@keyframes pulse{50%{opacity:.3}}.arrow{animation:nudge 1.6s ease-in-out infinite}@keyframes nudge{50%{transform:translateX(5px)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+
+<rect x=".5" y=".5" width="599" height="335" rx="14" fill="#171f2f" stroke="#2a3550"/>
+<rect x="28" y="0" width="64" height="4" fill="#ff7a68"/>
+<text class="mono" x="28" y="45" font-size="13.5" letter-spacing="1.5" fill="#ff7a68">AGENT EVALUATION</text>
+<circle class="pulse" cx="495.2" cy="40" r="5" fill="#3ecf9a"/><text class="mono" x="572" y="45" text-anchor="end" font-size="13.5" fill="#3ecf9a">RESULTS</text>
+<text x="28" y="86" font-size="27" font-weight="700" fill="#eef2fb">Mini Agent Benchmark</text>
+<text x="28" y="118" font-size="17" fill="#b9c4d8">A benchmark for command-line AI agents. Every task</text>
+<text x="28" y="142" font-size="17" fill="#b9c4d8">ships with baseline agents that prove its score means</text>
+<text x="28" y="166" font-size="17" fill="#b9c4d8">something.</text>
+<rect x="28" y="188" width="3" height="18" fill="#ff7a68"/><text x="41" y="202" font-size="15.5" fill="#8493ad"><tspan font-weight="700" fill="#eef2fb">100 / 0 / 0</tspan>  reference, do-nothing and cheating agents</text>
+<rect x="28" y="216" width="3" height="18" fill="#ff7a68"/><text x="41" y="230" font-size="15.5" fill="#8493ad"><tspan font-weight="700" fill="#eef2fb">15.3 to 0</tspan>  a cheating agent's score once cheat detectors are on</text>
+<rect x="28" y="248" width="70" height="27" rx="6" fill="#0e1420" stroke="#2a3550"/><text class="mono" x="39" y="266" font-size="13" fill="#b9c4d8">Python</text><rect x="106" y="248" width="102" height="27" rx="6" fill="#0e1420" stroke="#2a3550"/><text class="mono" x="117" y="266" font-size="13" fill="#b9c4d8">Claude API</text><rect x="216" y="248" width="70" height="27" rx="6" fill="#0e1420" stroke="#2a3550"/><text class="mono" x="227" y="266" font-size="13" fill="#b9c4d8">Docker</text><rect x="294" y="248" width="54" height="27" rx="6" fill="#0e1420" stroke="#2a3550"/><text class="mono" x="305" y="266" font-size="13" fill="#b9c4d8">Bash</text>
+<rect x="28" y="290" width="544" height="1" fill="#2a3550"/>
+<text class="mono" x="554" y="318" text-anchor="end" font-size="14.5" fill="#ff7a68">See results</text>
+<text class="mono arrow" x="560" y="318" font-size="15" fill="#ff7a68">→</text>
+</svg>

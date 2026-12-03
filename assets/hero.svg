@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Anjali Kumari, AI/ML Engineer. I build machine learning systems, and I write the tasks that break them. Open to AI/ML roles in Gurugram and can join immediately.">
+<title>Anjali Kumari, AI/ML Engineer. I build machine learning systems, and I write the tasks that break them. Open to AI/ML roles in Gurugram and can join immediately.</title>
+<style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+.serif{font-family:Georgia,'Times New Roman',serif}
+
+.rot{opacity:0;animation:show 15s infinite}
+.r0{animation-delay:0s}.r1{animation-delay:3s}.r2{animation-delay:6s}.r3{animation-delay:9s}.r4{animation-delay:12s}
+@keyframes show{0%{opacity:0}3%{opacity:1}17%{opacity:1}20%{opacity:0}100%{opacity:0}}
+.caret{animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.glow{animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate(0,0)}to{transform:translate(-90px,30px)}}
+.pulse{animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+@media (prefers-reduced-motion: reduce){.r0{opacity:1}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+
+<defs>
+  <clipPath id="clip"><rect width="1200" height="400" rx="18"/></clipPath>
+  <radialGradient id="g1" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ff7a68" stop-opacity=".34"/><stop offset="1" stop-color="#ff7a68" stop-opacity="0"/></radialGradient>
+  <radialGradient id="g2" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7aa2ff" stop-opacity=".30"/><stop offset="1" stop-color="#7aa2ff" stop-opacity="0"/></radialGradient>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="400" fill="#0e1420"/>
+  <circle class="glow" cx="1040" cy="70" r="300" fill="url(#g1)"/>
+  <circle class="glow" cx="860" cy="360" r="260" fill="url(#g2)"/>
+  <text class="mono" x="60" y="62" font-size="14" letter-spacing="3" fill="#ff7a68">AI/ML ENGINEER  ·  GURUGRAM, INDIA</text>
+  <circle class="pulse" cx="1004" cy="57" r="5" fill="#3ecf9a"/>
+  <text class="mono" x="1018" y="62" font-size="13" fill="#3ecf9a">OPEN TO WORK</text>
+  <text class="serif" x="58" y="142" font-size="76" fill="#eef2fb">Anjali Kumari<tspan fill="#ff7a68">.</tspan></text>
+  <text class="serif" x="60" y="196" font-size="26" fill="#b9c4d8">I build machine learning systems, and I write the tasks that <tspan fill="#ff7a68" font-style="italic">break</tspan> them.</text>
+  <text class="mono" x="60" y="246" font-size="20" fill="#ff7a68">&gt;</text>
+  <text class="mono rot r0" x="88" y="246" font-size="20" fill="#eef2fb">LLM and agent evaluation</text>
+<text class="mono rot r1" x="88" y="246" font-size="20" fill="#eef2fb">benchmark task design</text>
+<text class="mono rot r2" x="88" y="246" font-size="20" fill="#eef2fb">RAG and tool-using agents</text>
+<text class="mono rot r3" x="88" y="246" font-size="20" fill="#eef2fb">computer vision and NLP</text>
+<text class="mono rot r4" x="88" y="246" font-size="20" fill="#eef2fb">models people can open and use</text>
+  <rect class="caret" x="62" y="256" width="14" height="3" fill="#ff7a68"/>
+  <rect x="60" y="292" width="258" height="76" rx="10" fill="#171f2f" stroke="#2a3550"/>
+<text class="serif" x="80" y="328" font-size="27" fill="#eef2fb">9.88</text>
+<text class="mono" x="80" y="352" font-size="13.5" fill="#8493ad">CGPA, B.Tech CSE 2026</text>
+<rect x="334" y="292" width="258" height="76" rx="10" fill="#171f2f" stroke="#2a3550"/>
+<text class="serif" x="354" y="328" font-size="27" fill="#eef2fb">10 months</text>
+<text class="mono" x="354" y="352" font-size="13.5" fill="#8493ad">LLM evaluation at Ethara.AI</text>
+<rect x="608" y="292" width="258" height="76" rx="10" fill="#171f2f" stroke="#2a3550"/>
+<text class="serif" x="628" y="328" font-size="27" fill="#eef2fb">6</text>
+<text class="mono" x="628" y="352" font-size="13.5" fill="#8493ad">public AI projects</text>
+<rect x="882" y="292" width="258" height="76" rx="10" fill="#171f2f" stroke="#2a3550"/>
+<text class="serif" x="902" y="328" font-size="27" fill="#eef2fb">4</text>
+<text class="mono" x="902" y="352" font-size="13.5" fill="#8493ad">live demos in the browser</text>
+</g>
+<rect x=".5" y=".5" width="1199" height="399" rx="18" fill="none" stroke="#2a3550"/>
+</svg>

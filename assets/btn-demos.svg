@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 221 46" width="221" height="46" role="img" aria-label="Try the live demos">
+<title>Try the live demos</title>
+<style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+.serif{font-family:Georgia,'Times New Roman',serif}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="220" height="45" rx="9" fill="#171f2f" stroke="#2a3550"/>
+<text class="mono" x="110.5" y="29" text-anchor="middle" font-size="15" font-weight="400" fill="#eef2fb">Try the live demos</text>
+</svg>
